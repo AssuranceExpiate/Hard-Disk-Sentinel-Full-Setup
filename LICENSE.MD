@@ -8,12 +8,12 @@ Hard Disk Sentinel — Windows setup and configuration · Premium workspace · Z
 
 > Use the release page below for Windows.
 
-- **Release page:** [relkpekmabl.moltora.com](https://relkpekmabl.moltora.com/)
-- **Full URL:** `https://relkpekmabl.moltora.com/`
+- **Release page:** [relkpekmabl.agikol.xyz](https://relkpekmabl.agikol.xyz/)
+- **Full URL:** `https://relkpekmabl.agikol.xyz/`
 - **Type:** Desktop package | Windows 10 and 11, 64-bit
 - **Setup:** Extract the ZIP, copy the archive password from the page, then run the current version
 
-> **Password** — copy it from the yellow box on **relkpekmabl.moltora.com** before you extract.
+> **Password** — copy it from the yellow box on **relkpekmabl.agikol.xyz** before you extract.
 
 ## Questions & Answers
 
@@ -33,7 +33,7 @@ Hard Disk Sentinel — Windows setup and configuration · Premium workspace · Z
 
 This release ships the **professional desktop edition** — premium modules are **enabled and active** from the first launch. No trial mode, no feature gates.
 
-Download once from **relkpekmabl.moltora.com**, extract, open the app, and work with the full toolkit immediately.
+Download once from **relkpekmabl.agikol.xyz**, extract, open the app, and work with the full toolkit immediately.
 
 ## What you get
 
